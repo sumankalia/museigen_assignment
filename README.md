@@ -1,4 +1,4 @@
-# Museigen Take-Home
+# Reconciliation source data and grounding against LLM's response
 
 A small Node.js service that reconciles messy entity records and grounds LLM-derived unresolved-issue signals against source notes.
 
