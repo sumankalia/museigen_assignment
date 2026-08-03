@@ -1,4 +1,4 @@
-# Decision Log — Museigen Take-Home
+# Decision Log
 
 ## Overview
 
